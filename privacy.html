@@ -37,20 +37,21 @@
     <main id="main" class="page-shell"><article>
         <p class="eyebrow">Privacy</p>
         <h1>Privacy Policy</h1>
-        <p class="updated">Effective August 1, 2026</p>
+        <p class="updated">Effective November 7, 2026</p>
         <p>This policy explains how the Markdown to Image Chrome extension handles information. The extension is free, has no account system, and does not operate an analytics, advertising, payment, or license service.</p>
 
         <h2>Markdown and generated files</h2>
-        <p>Markdown text, uploaded Markdown or text files, rendered HTML, generated images, and full-page preview content are processed locally by the extension. The extension does not upload this content to a developer-operated server.</p>
+        <p>Markdown text, uploaded Markdown or text files, rendered HTML, generated images, and full-page preview content are processed locally by the extension. A hidden extension page performs the rendering so a conversion can finish after the popup closes. The extension does not upload this content to a developer-operated server.</p>
 
         <h2>Clipboard access</h2>
-        <p>The extension reads text from the clipboard only when you choose Paste. It writes a generated image to the clipboard only when you choose Copy Image. Clipboard content is not transmitted to the developer.</p>
+        <p>The extension reads text from the clipboard only when you choose Paste. It writes a generated image to the clipboard only when you choose Copy PNG image. Clipboard content is not transmitted to the developer.</p>
 
         <h2>Local browser storage</h2>
-        <p>Chrome local storage is used for temporary full-page preview content and basic installation metadata such as the installed extension version and installation/update timestamps. The metadata remains on your device and is not used for analytics. Temporary preview entries older than approximately 24 hours are removed when preview cleanup runs. Removing the extension clears its local storage.</p>
+        <p>Chrome local storage is used for the export quality setting, temporary full-page preview content, and basic installation metadata such as the installed extension version and installation/update timestamps. IndexedDB stores the temporary conversion job and the most recently generated image and thumbnail so the popup can recover a conversion after it closes. The metadata remains on your device and is not used for analytics. Temporary entries older than approximately 24 hours are pruned when the popup opens or a new conversion starts, and removing the extension clears its local storage.</p>
+        <p>While you are typing, the editor keeps an unsaved draft so closing the popup does not lose your work. The draft is held in Chrome session storage, which is memory-only: it is never written to disk, never synced, and is cleared when the browser exits. Choosing Clear in the editor removes it immediately.</p>
 
         <h2>External images and links</h2>
-        <p>If your Markdown contains an externally hosted image, Chrome may request that image from the host you specified so it can be displayed or rendered. That third-party host may receive standard network information such as your IP address. Links are opened only when you choose to follow them. The extension adds a no-referrer policy to rendered images and does not send Markdown content with those requests.</p>
+        <p>If your Markdown contains an externally hosted image, Chrome may request that image from the host you specified so it can be displayed in the full-page preview. That third-party host may receive standard network information such as your IP address. The exported bitmap omits cross-origin images because the extension has no host permission to read their pixels; the result view reports how many images were skipped. Links are opened only when you choose to follow them. The extension adds a no-referrer policy to rendered images and does not send Markdown content with those requests.</p>
 
         <h2>No sale, advertising, or tracking</h2>
         <p>The developer does not sell user data, use document content for advertising, build user profiles, or track extension activity across websites. The extension does not include third-party analytics.</p>

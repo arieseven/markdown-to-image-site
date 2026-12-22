@@ -198,11 +198,15 @@
                 </details>
                 <details>
                     <summary>Which formats can it export?</summary>
-                    <p>You can download PNG, JPG, and SVG files. You can also copy a generated PNG to the clipboard.</p>
+                    <p>You can download PNG, JPG, and SVG files. You can also copy a generated PNG to the clipboard. The SVG export embeds the rendered bitmap in an SVG container; text is not converted to editable vector paths.</p>
                 </details>
                 <details>
                     <summary>Can it turn Markdown into PDF?</summary>
                     <p>The extension opens Markdown in a full-page preview with a table of contents. Use Chrome's Print dialog to print the page or save it as a PDF.</p>
+                </details>
+                <details>
+                    <summary>Are there size or image limits?</summary>
+                    <p>To keep image exports readable and reliable, documents over 200 KB or 4,000 lines are not converted to a single image; use the full-page preview and Print / Save as PDF, or split the document. Remote images appear in the preview but are omitted from the exported bitmap because the extension has no host permission to read their pixels.</p>
                 </details>
                 <details>
                     <summary>Does it require an account or subscription?</summary>
